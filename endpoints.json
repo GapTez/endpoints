@@ -1,0 +1,26 @@
+{
+  "endpoints" : [
+    {
+      "label" : "primary",
+      "priority" : 1,
+      "tlsHostname" : null,
+      "url" : "https://gaptez.com"
+    },
+    {
+      "label" : "backup",
+      "priority" : 2,
+      "tlsHostname" : null,
+      "url" : "https://gaptez.uz"
+    },
+    {
+      "label" : "direct-ip",
+      "priority" : 3,
+      "tlsHostname" : "gaptez.com",
+      "url" : "https://77.42.8.158"
+    }
+  ],
+  "expiresAt" : "2027-08-17T00:00:00Z",
+  "signature" : "ikQBkYNQ6n7D+JDMBNVM1BH+LcZ3xYpnqOARtGYNwvlYfEuxAVTzO7h+/WhQPIIV2ADNotWJia0I46CTneoaCw==",
+  "updated" : "2026-08-17",
+  "version" : 1
+}
